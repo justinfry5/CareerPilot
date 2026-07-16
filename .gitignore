@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code settings
+.vscode/
+
+# Logs
+logs/
+
+# SQLite databases
+*.db
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Playwright reports
+playwright-report/
+
+# Test cache
+.pytest_cache/
