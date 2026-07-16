@@ -1,10 +1,22 @@
-from excel_manager import get_company_list
+from excel_manager import load_companies
+from browser import open_page
 
-companies = get_company_list()
 
-print("\nInternship Monitor\n")
+def main():
 
-print(f"Companies Found: {len(companies)}\n")
+    print("=" * 50)
+    print("CareerPilot")
+    print("=" * 50)
 
-for company in companies:
-    print(company)
+    companies = load_companies()
+
+    company = companies[0]
+
+    print(f"\nCompany: {company['company']}")
+    print(f"Opening: {company['careers_url']}")
+
+    open_page(company["careers_url"])
+
+
+if __name__ == "__main__":
+    main()
